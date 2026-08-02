@@ -54,5 +54,5 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #    endif
 #endif
 #ifdef RGB_MATRIX_ENABLE
-#    define RGB_MATRIX_SPLIT    { 37, 37 }
+#    define SPLIT_TRANSPORT_MIRROR
 #endif
