@@ -13,6 +13,13 @@
 #define SPLIT_WATCHDOG_ENABLE
 #define SPLIT_WATCHDOG_TIMEOUT 3000
 
+// Prevent issues of keyboard not responding after computer wakes from
+// sleep (at least on Linux).
+#define USB_SUSPEND_WAKEUP_DELAY 2000
+// This will prevent such issues but through the keyboard not being
+// able to wake up the system.
+//#define NO_USB_STARTUP_CHECK
+
 // Use int16_t for mouse x/y reports so the full PMW3360 sensor range
 // (-32768..32767) is preserved. Without this, QMK clips sensor deltas to
 // int8_t (-128..127) per cycle, losing motion data during fast movements.
